@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="service_desc">Jarvis aapke bolne par screen padhega aur tap, scroll, click karke phone chalayega.</string>
+</resources>
